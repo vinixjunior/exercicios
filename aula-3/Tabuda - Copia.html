@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Tabuada</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Tabuada</h1>
+
+            <p>Digite o número que você quer saber a tabuada</p>
+
+            <label for="txt1">Digite aqui:</label><input type="number" id="txtInicial">
+            
+            
+
+            <button onclick="botao_click()">Botão</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            //você irá programar aqui!
+            var mensagem = "";
+            var soma = "";
+
+            var inicial1 = document.getElementById("txtInicial").value;
+            var inicial = parseFloat(inicial1);
+
+            for (var i = 1; i <= 10; i++) {
+
+                var resto = (i > 0);
+
+                if (resto == true) {
+
+                    var multiplicacao = i * inicial;
+
+                    mensagem = (inicial + " x " + i + " = " + multiplicacao + "\r");
+                    soma += mensagem;
+
+                }
+            }
+
+            alert(soma);
+        }
+
+    </script>
+
+</body>
+</html>

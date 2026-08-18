@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>glicose</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Glicose</h1>
+
+            <p> Adicione abaixo quanto está sua glicose e saiba se você está com diabetes.</p>
+
+            <label for="txt1">Quanto está sua glicose?:</label><input type="number" id="diabetes">
+
+
+            <button onclick="botao_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var calcule = document.getElementById("diabetes").value;
+
+            var calcule1 = parseFloat(calcule);
+
+            if (calcule1 <= 100) {
+
+                alert("Está Normal");
+            }
+
+            else if (calcule1 > 100 && calcule1 <= 140) {
+
+                alert("Está Elevado");
+
+            }
+
+            else {
+
+                alert("Está Com Diabetes");
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

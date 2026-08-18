@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Calculadora Simples</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Calculadora Simples</h1>
+
+            <p>Coloque seu calculo e descubra o valor</p>
+
+            <label for="txt1">Primeiro número:</label><input type="text" id="txtInicial">
+           
+            
+            <label for="txt1">Operação:</label><input type="text" id="txtOpera">
+          
+            
+            <label for="txt1">Segundo Número:</label><input type="text" id="txtFinal">
+
+
+
+            <button onclick="botao_click()">Calcule</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+
+            var inicial1 = document.getElementById("txtInicial").value;
+            var inicial = parseFloat(inicial1);
+
+            var operacao = document.getElementById("txtOpera").value;
+
+            var final1 = document.getElementById("txtFinal").value;
+            var final = parseFloat(final1);
+
+            if (operacao == "+") {
+
+                var soma = inicial + final;
+
+                alert(inicial + " + " + final + " = " + soma);
+            }
+
+            else if (operacao == "-") {
+
+                var subtracao = inicial - final;
+
+                alert(inicial + " - " + final + " = " + subtracao);
+            }
+
+            else if (operacao == "x") {
+
+                var multiplicacao = inicial * final;
+
+                alert(inicial + " x " + final + " = " + multiplicacao);
+            }
+
+            else if (operacao == "/") {
+
+                var divisao = inicial / final;
+
+                alert(inicial + " / " + final + " = " + divisao)
+
+
+            }
+
+            else {
+                alert("Operção inválida");
+
+
+                return;
+            }
+        }
+
+    </script>
+
+</body>
+</html>

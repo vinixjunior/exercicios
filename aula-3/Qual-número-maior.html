@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Número Maior</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Número Maior</h1>
+
+            <p>Digite dois número e descubra qual o maior</p>
+
+            <label for="txt1">Digite para exibir:</label> <input type="number" id="txt1">
+
+
+            <label for="txt1">Digite para exibir:</label> <input type="number" id="txt2">
+
+
+            <button onclick="botao_click()">Exibir</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            //você irá programar aqui!
+
+            var mensagem   = "O número maior é: ";
+
+            var inicial1 = document.getElementById("txt1").value;
+            var inicial = parseFloat(inicial1);
+
+            var final1 = document.getElementById("txt2").value;
+            var final = parseFloat(final1);
+
+            if (inicial > final) {
+
+                alert(mensagem + inicial);
+            }
+
+            else {
+                alert(mensagem + final);
+            }
+        }
+
+    </script>
+
+</body>
+</html>

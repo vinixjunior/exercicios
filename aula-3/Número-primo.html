@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Primo</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Primo</h1>
+
+            <p>Informe o número que você quer saber se é primo</p>
+
+            <label for="txt1">IDigite aqui:</label><input type="Number" id="txtPrimo">
+            
+
+            <button onclick="botao_click()">Botão</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            //você irá programar aqui!
+
+            var inicial1 = document.getElementById("txtPrimo").value;
+            var inicial = parseFloat(inicial1);
+
+            var divisores = 0;
+            for (var i = 1; i <= inicial; i++) {
+
+                if (inicial % i == 0) {
+
+                    divisores += i
+
+                }
+            }
+
+            if (divisores == 2) {
+
+                alert(incial + "é um número primo");
+
+
+            }
+            else {
+                alert(incial + "Não é um número primo")
+            }
+        }
+
+    </script>
+
+</body>
+</html>
